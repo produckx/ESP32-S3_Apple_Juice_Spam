@@ -1,4 +1,4 @@
-# EvilAppleJuice-ESP32
+# ProDuckX-ESP32
 
 Dự án nghiên cứu và mô phỏng giao thức phát sóng quảng bá BLE (Bluetooth Low Energy) trên dòng vi điều khiển **ESP32** (tương thích ESP32, ESP32-C3, ESP32-S3).
 
